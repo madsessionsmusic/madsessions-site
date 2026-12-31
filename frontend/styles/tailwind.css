@@ -3,3 +3,8 @@
 @source '../../config';
 @source '../../plugins';
 @source '../../src';
+
+@theme {
+  --color-yellow: #F3ECE1;
+  --color-orange: #E07A10;
+}

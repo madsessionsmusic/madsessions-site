@@ -1,11 +1,16 @@
-<header>
-  <img src="<%= relative_url '/images/logo.svg' %>" alt="Logo" />
+<header class="bg-yellow">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Top">
+    <div class="w-full py-6 flex items-center justify-between border-b border-orange-500 lg:border-none">
+      <div class="flex items-center">
+        <a href="/">
+          <span class="sr-only">M.A.D. Sessions</span>
+          <img class="h-20 w-auto" src="<%= relative_url '/images/retro-logo.png' %>" alt="M.A.D. Sessions Logo">
+        </a>
+      </div>
+      <div class="ml-10 space-x-4">
+        <a href="/releases/" class="inline-block py-2 px-4 border border-transparent rounded-md text-xl uppercase font-medium text-orange-600 hover:bg-orange-50">Releases</a>
+        <a href="/dj-dates/" class="inline-block py-2 px-4 border border-transparent rounded-md text-xl uppercase font-medium text-orange-600 hover:bg-orange-50">DJ Dates</a>
+      </div>
+    </div>
+  </nav>
 </header>
-
-<nav>
-  <ul>
-    <li><a href="<%= relative_url '/' %>">Home</a></li>
-    <li><a href="<%= relative_url '/about' %>">About</a></li>
-    <li><a href="<%= relative_url '/posts' %>">Posts</a></li>
-  </ul>
-</nav>
