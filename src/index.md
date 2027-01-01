@@ -4,16 +4,17 @@
 layout: default
 ---
 
-<div class="flex flex-col items-center justify-center gap-10 py-12 bg-yellow">
+<div class="flex flex-col items-center justify-center gap-10 py-12 bg-yellow dark:bg-black">
   <div class="flex w-full justify-center">
-    <img
-      src="<%= relative_url 'images/mad-sessions-logo.png' %>"
-      alt="MAD Sessions"
-      class="h-[300px] w-auto max-w-full object-contain"
-    />
+    <picture>
+      <source srcset="<%= relative_url 'images/mad-sessions-dark.png' %>" media="(prefers-color-scheme: dark)">
+      <img src="<%= relative_url 'images/mad-sessions-logo.png' %>"
+           alt="MAD Sessions"
+           class="h-[300px] w-auto max-w-full object-contain"/>
+    </picture>
   </div>
 
-  <div class="flex items-center justify-center gap-8 bg-yellow">
+  <div class="flex items-center justify-center gap-8">
     <a href="https://instagram.com/madsessionsofficial" aria-label="MAD Sessions on Instagram"
        class="text-neutral-900 transition-colors duration-200 hover:text-[#e8761c]">
       <!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com (Icons: CC BY 4.0) -->

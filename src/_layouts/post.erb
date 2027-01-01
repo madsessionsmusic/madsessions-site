@@ -2,14 +2,14 @@
 layout: default
 ---
 
-<div class="relative py-16 bg-yellow overflow-hidden">
+<div class="relative py-16 bg-yellow dark:bg-black overflow-hidden">
   <div class="relative px-4 sm:px-6 lg:px-8">
     <div class="text-lg max-w-prose mx-auto">
       <h1>
-        <span class="mt-2 block text-3xl text-center leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl"><%= data.title %></span>
+        <span class="mt-2 block text-3xl text-center leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl dark:text-white"><%= data.title %></span>
       </h1>
     </div>
-    <div class="mt-16 prose prose-indigo prose-lg text-gray-600 mx-auto">
+    <div class="mt-16 prose prose-indigo prose-lg text-gray-600 dark:text-gray-300 mx-auto">
       <%= yield %>
     </div>
   </div>
